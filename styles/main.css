@@ -1,0 +1,38 @@
+body {
+    font-family: 'Roboto', Arial, sans-serif; 
+    background-color: #FFFFFF; 
+    color: #1a1a1a; 
+    margin: 0;
+    padding: 0;
+}
+
+/* Reglas de Accesibilidad: Letra Grande (18pt+) */
+p, li {
+    font-size: 1.15em; 
+    line-height: 1.6; 
+}
+
+/* Regla de Accesibilidad: Alto Contraste */
+h1, h2, h3 {
+    color: #000000;
+}
+
+/* Regla de Accesibilidad: Botones Grandes */
+button {
+    font-size: 1.2em; 
+    padding: 12px 20px;
+    background-color: #007bff; 
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+}
